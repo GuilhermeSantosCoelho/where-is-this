@@ -13,7 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location to calculate the distance and direction to cities.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs access to your location to calculate the distance and direction to cities."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -21,8 +25,20 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
     },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location to show distance and direction to cities."
+        }
+      ]
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
     }

@@ -33,6 +33,9 @@ yarn-error.*
 # local env files
 .env*.local
 
+# config files with API keys
+config.ts
+
 # typescript
 *.tsbuildinfo
 
